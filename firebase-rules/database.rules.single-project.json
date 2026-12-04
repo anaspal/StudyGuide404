@@ -1,0 +1,80 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "sections": {
+      "out-a": {
+        "content": {
+          ".read": true,
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_A')"
+        },
+        "files": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_A')",
+          "$id": {
+            ".read": true
+          }
+        },
+        "images": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_A')",
+          "$id": {
+            ".read": true
+          }
+        }
+      },
+      "out-b": {
+        "content": {
+          ".read": true,
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_B')"
+        },
+        "files": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_B')",
+          "$id": {
+            ".read": true
+          }
+        },
+        "images": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_B')",
+          "$id": {
+            ".read": true
+          }
+        }
+      },
+      "out-c": {
+        "content": {
+          ".read": true,
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_C')"
+        },
+        "files": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_C')",
+          "$id": {
+            ".read": true
+          }
+        },
+        "images": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_C')",
+          "$id": {
+            ".read": true
+          }
+        }
+      },
+      "out-d": {
+        "content": {
+          ".read": true,
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_D')"
+        },
+        "files": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_D')",
+          "$id": {
+            ".read": true
+          }
+        },
+        "images": {
+          ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID_OUT_D')",
+          "$id": {
+            ".read": true
+          }
+        }
+      }
+    }
+  }
+}

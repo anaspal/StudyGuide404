@@ -1,0 +1,22 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "content": {
+      ".read": true,
+      ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID')"
+    },
+    "files": {
+      ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID')",
+      "$id": {
+        ".read": true
+      }
+    },
+    "images": {
+      ".write": "auth != null && (auth.uid === 'OWNER_UID' || auth.uid === 'SUPERVISOR_UID')",
+      "$id": {
+        ".read": true
+      }
+    }
+  }
+}
